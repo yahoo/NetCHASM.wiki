@@ -23,11 +23,11 @@ This creates Host Group with default no marking. In order to mark the hosts we n
 
 Setting a mark to a IP address
 
-`hm_command sethostmark <HOSTGROUP-NAME> <HOSTNAME> <IP-ADDRESS> <VALUE>`
+`hm_command sethostmark <HOSTGROUP-NAME> <HOSTNAME> <IP-ADDRESS> <VALUE1> <VALUE2> ...`
 
 For example based on the above config. Assuming host1.hm.foo.com resolved to 127.0.0.1
 
-`hm_command sethostmark hostGroup1.hm.foo.com host1.hm.foo.com 127.0.0.1 45`
+`hm_command sethostmark hostGroup1.hm.foo.com host1.hm.foo.com 127.0.0.1 45 46 47`
 
 **Retrieve a mark**
 
@@ -45,12 +45,12 @@ This would print the value 45
 
 To removing the set mark 
 
-`hm_command removehostmark <HOSTGROUP-NAME> <HOSTNAME> <IP-ADDRESS>`
+`hm_command removehostmark <HOSTGROUP-NAME> <HOSTNAME> <IP-ADDRESS> <VALUE1> <VALUE2> ...`
 
 Example
 
-`hm_command removehostmark hostGroup1.hm.foo.com host1.hm.foo.com 127.0.0.1`
-This would remove the mark on the Host/IP
+`hm_command removehostmark hostGroup1.hm.foo.com host1.hm.foo.com 127.0.0.1 45 46`
+This would remove the mark 45 and 46 on the Host/IP. The mark 47 would continue to health check.
 
 
 ## Important Note
