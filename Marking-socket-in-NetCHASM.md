@@ -21,7 +21,7 @@ This creates Host Group with default no marking. In order to mark the hosts we n
 ### 2. Marking host 
 **Set a Mark**
 
-Setting a mark to a IP address
+Adding a mark to a IP address
 
 `hm_command sethostmark <HOSTGROUP-NAME> <HOSTNAME> <IP-ADDRESS> <VALUE1> <VALUE2> ...`
 
