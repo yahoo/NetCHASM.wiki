@@ -19,7 +19,7 @@ The check type can be **http-mark, https-mark or https-mark-no-peer-check**
 This creates Host Group with default no marking. In order to mark the hosts we need to use **hm_command** utility.  
 
 ### 2. Marking host 
-**Set a Mark**
+**Add a Mark**
 
 Adding a mark to a IP address
 
